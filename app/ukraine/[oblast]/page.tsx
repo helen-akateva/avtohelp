@@ -71,7 +71,7 @@ export default async function OblastPage({ params }: Props) {
       <Header />
       <main className="pt-16 lg:pt-20">
         <section className="relative overflow-hidden min-h-[100svh] flex items-center bg-[#1E3A5F]">
-          <div className="absolute inset-0 z-0">
+          <div className="absolute inset-0 z-0 pointer-events-none">
             <Image
               src="/images/1.webp"
               alt={`Евакуатор ${region.name}`}
@@ -80,8 +80,8 @@ export default async function OblastPage({ params }: Props) {
               quality={60}
               className="object-cover object-[35%_80%] sm:object-[center_60%] lg:object-center"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#1E3A5F]/95 via-[#1E3A5F]/75 to-[#1E3A5F]/40 sm:hidden" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#1E3A5F]/90 via-[#1E3A5F]/65 to-[#1E3A5F]/20 hidden sm:block" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#1E3A5F]/95 via-[#1E3A5F]/75 to-[#1E3A5F]/40 sm:hidden pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#1E3A5F]/90 via-[#1E3A5F]/65 to-[#1E3A5F]/20 hidden sm:block pointer-events-none" />
           </div>
           <div className="max-w-7xl mx-auto px-4 py-24 sm:py-20 w-full relative z-10">
             <div className="max-w-2xl flex flex-col gap-5 text-center sm:text-left items-center sm:items-start">

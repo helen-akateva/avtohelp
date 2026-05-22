@@ -38,7 +38,7 @@ export default function UkrainePage() {
       <Header />
       <main className="pt-16 lg:pt-20">
         <section className="relative overflow-hidden min-h-[100svh] flex items-center bg-[#1E3A5F]">
-          <div className="absolute inset-0 z-0">
+          <div className="absolute inset-0 z-0 pointer-events-none">
             <Image
               src="/images/1.webp"
               alt="Евакуатор по всій Україні"
@@ -47,8 +47,8 @@ export default function UkrainePage() {
               quality={60}
               className="object-cover object-[35%_80%] sm:object-[center_60%] lg:object-center"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#1E3A5F]/95 via-[#1E3A5F]/75 to-[#1E3A5F]/40 sm:hidden" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#1E3A5F]/90 via-[#1E3A5F]/65 to-[#1E3A5F]/20 hidden sm:block" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#1E3A5F]/95 via-[#1E3A5F]/75 to-[#1E3A5F]/40 sm:hidden pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#1E3A5F]/90 via-[#1E3A5F]/65 to-[#1E3A5F]/20 hidden sm:block pointer-events-none" />
           </div>
           <div className="max-w-7xl mx-auto px-4 py-24 sm:py-20 w-full relative z-10">
             <div className="max-w-2xl flex flex-col gap-5 text-center sm:text-left items-center sm:items-start">
@@ -81,7 +81,10 @@ export default function UkrainePage() {
                     href={PHONE_LINK}
                     className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
                   >
-                    <Phone size={24} className="fill-white pointer-events-none" />
+                    <Phone
+                      size={24}
+                      className="fill-white pointer-events-none"
+                    />
                     {PHONE_DISPLAY}
                   </a>
                   <div className="flex gap-3 items-center">
@@ -139,7 +142,10 @@ export default function UkrainePage() {
                     href={PHONE_UA_LINK}
                     className="flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
                   >
-                    <Phone size={24} className="fill-white pointer-events-none" />
+                    <Phone
+                      size={24}
+                      className="fill-white pointer-events-none"
+                    />
                     {PHONE_UA_DISPLAY}
                   </a>
                   <div className="flex gap-3 items-center">
@@ -203,15 +209,15 @@ export default function UkrainePage() {
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               <Link
                 href="/"
-                className="bg-white rounded-2xl p-6 border-2 border-[#F97316]/60 shadow-sm hover:border-[#F97316] hover:shadow-md transition-all group relative"
+                className="bg-white rounded-2xl p-6 border-2 border-[#F97316]/60 shadow-sm hover:border-[#F97316] hover:shadow-md transition-all group relative block"
               >
-                <span className="absolute top-3 right-3 text-xs font-bold bg-[#F97316] text-white px-2 py-0.5 rounded-full">
+                <span className="absolute top-3 right-3 text-xs font-bold bg-[#F97316] text-white px-2 py-0.5 rounded-full pointer-events-none">
                   Столиця
                 </span>
-                <h3 className="font-black text-[#1E3A5F] text-lg group-hover:text-[#F97316] transition-colors">
+                <h3 className="font-black text-[#1E3A5F] text-lg group-hover:text-[#F97316] transition-colors pointer-events-none">
                   Київ та Київська область
                 </h3>
-                <p className="text-gray-400 text-sm mt-1">
+                <p className="text-gray-400 text-sm mt-1 pointer-events-none">
                   Київ, Бровари, Біла Церква, Бориспіль...
                 </p>
               </Link>
@@ -219,12 +225,12 @@ export default function UkrainePage() {
                 <Link
                   key={region.slug}
                   href={`/ukraine/${region.slug}`}
-                  className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:border-[#F97316]/40 hover:shadow-md transition-all group"
+                  className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:border-[#F97316]/40 hover:shadow-md transition-all group block"
                 >
-                  <h3 className="font-black text-[#1E3A5F] text-lg group-hover:text-[#F97316] transition-colors">
+                  <h3 className="font-black text-[#1E3A5F] text-lg group-hover:text-[#F97316] transition-colors pointer-events-none">
                     {region.name}
                   </h3>
-                  <p className="text-gray-400 text-sm mt-1">
+                  <p className="text-gray-400 text-sm mt-1 pointer-events-none">
                     {region.center.name},{" "}
                     {region.cities
                       .slice(0, 3)
