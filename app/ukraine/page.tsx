@@ -243,7 +243,7 @@ export default function UkrainePage() {
             </div>
           </div>
         </section>
-        <Prices />
+        <Prices showSecondPhone />
         <Services />
         <HowToOrder />
         <FAQ />

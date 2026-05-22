@@ -232,7 +232,7 @@ export default async function OblastPage({ params }: Props) {
         </section>
 
         <TrustBadges />
-        <Prices />
+        <Prices showSecondPhone/>
         <Services />
         <HowToOrder />
 

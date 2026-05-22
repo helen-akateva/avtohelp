@@ -1,28 +1,13 @@
-"use client";
-
 import { Phone } from "lucide-react";
-import { usePathname } from "next/navigation";
 import {
   PHONE_LINK, PHONE_DISPLAY,
   PHONE_UA_LINK, PHONE_UA_DISPLAY,
 } from "@/lib/constants";
 
 const priceRows = [
-  {
-    type: "По Київу та Київській області",
-    base: "від 1500 до 2500 грн",
-    perKm: "50 грн/км",
-  },
-  {
-    type: "По областях України",
-    base: "від 1000 грн",
-    perKm: "50 грн/км",
-  },
-  {
-    type: "Перевезення понад 500 км",
-    base: "без фіксованої подачі",
-    perKm: "від 20 грн/км",
-  },
+  { type: "По Київу та Київській області", base: "від 1500 до 2500 грн", perKm: "50 грн/км" },
+  { type: "По областях України", base: "від 1000 грн", perKm: "50 грн/км" },
+  { type: "Перевезення понад 500 км", base: "без фіксованої подачі", perKm: "від 20 грн/км" },
 ];
 
 const lafetaFeatures = [
@@ -37,10 +22,7 @@ const poputniyFeatures = [
   "Уточнюйте наявність попутного евакуатора по телефону",
 ];
 
-export default function Prices() {
-  const pathname = usePathname();
-  const isUkraine = pathname.startsWith("/ukraine");
-
+export default function Prices({ showSecondPhone = false }: { showSecondPhone?: boolean }) {
   return (
     <section id="prices" className="bg-[#F0F4F8] py-12 lg:py-24">
       <div className="max-w-4xl mx-auto px-4">
@@ -53,7 +35,6 @@ export default function Prices() {
           </p>
         </header>
 
-        {/* Попередження про маніпулятор */}
         <div className="bg-amber-50 border border-amber-200 rounded-2xl px-5 py-4 mb-6 flex items-start gap-3">
           <span className="text-xl shrink-0">⚠️</span>
           <p className="text-amber-800 text-sm sm:text-base font-medium leading-relaxed">
@@ -66,29 +47,17 @@ export default function Prices() {
             <table className="w-full text-left border-collapse table-fixed sm:table-auto">
               <thead className="bg-[#1E3A5F] text-white">
                 <tr>
-                  <th className="px-4 py-4 md:px-8 md:py-6 text-[10px] md:text-sm font-bold uppercase tracking-wider w-[40%]">
-                    Тип
-                  </th>
-                  <th className="px-2 py-4 md:px-6 md:py-6 text-[10px] md:text-sm font-bold uppercase tracking-wider text-center w-[30%]">
-                    Подача
-                  </th>
-                  <th className="px-4 py-4 md:px-8 md:py-6 text-[10px] md:text-sm font-bold uppercase tracking-wider text-right w-[30%]">
-                    За км
-                  </th>
+                  <th className="px-4 py-4 md:px-8 md:py-6 text-[10px] md:text-sm font-bold uppercase tracking-wider w-[40%]">Тип</th>
+                  <th className="px-2 py-4 md:px-6 md:py-6 text-[10px] md:text-sm font-bold uppercase tracking-wider text-center w-[30%]">Подача</th>
+                  <th className="px-4 py-4 md:px-8 md:py-6 text-[10px] md:text-sm font-bold uppercase tracking-wider text-right w-[30%]">За км</th>
                 </tr>
               </thead>
               <tbody className="text-[#1E3A5F]">
                 {priceRows.map((row, i) => (
                   <tr key={i} className="border-b border-gray-50 last:border-0">
-                    <td className="px-4 py-5 md:px-8 md:py-8 text-xs sm:text-lg font-bold leading-tight">
-                      {row.type}
-                    </td>
-                    <td className="px-2 py-5 md:px-6 md:py-8 text-center text-[11px] sm:text-lg font-black text-[#F97316]">
-                      {row.base}
-                    </td>
-                    <td className="px-4 py-5 md:px-8 md:py-8 text-right text-[11px] sm:text-lg font-black whitespace-nowrap">
-                      {row.perKm}
-                    </td>
+                    <td className="px-4 py-5 md:px-8 md:py-8 text-xs sm:text-lg font-bold leading-tight">{row.type}</td>
+                    <td className="px-2 py-5 md:px-6 md:py-8 text-center text-[11px] sm:text-lg font-black text-[#F97316]">{row.base}</td>
+                    <td className="px-4 py-5 md:px-8 md:py-8 text-right text-[11px] sm:text-lg font-black whitespace-nowrap">{row.perKm}</td>
                   </tr>
                 ))}
               </tbody>
@@ -132,7 +101,7 @@ export default function Prices() {
               <Phone size={20} fill="white" strokeWidth={0} className="shrink-0 w-4 h-4 sm:w-6 sm:h-6 pointer-events-none" />
               <span>Замовити: {PHONE_DISPLAY}</span>
             </a>
-            {isUkraine && (
+            {showSecondPhone && (
               <a
                 href={PHONE_UA_LINK}
                 className="flex items-center justify-center gap-2 bg-white border-2 border-[#F97316] text-[#F97316] font-black text-[13px] xs:text-[14px] sm:text-xl lg:text-2xl py-4 md:py-6 w-full rounded-2xl md:rounded-3xl whitespace-nowrap px-2"
