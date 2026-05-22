@@ -98,7 +98,7 @@ export default async function DistrictPage({ params }: Props) {
                   href={PHONE_LINK}
                   className="flex items-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-black text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
                 >
-                  <Phone size={22} className="fill-white" />
+                  <Phone size={22} className="fill-white pointer-events-none" />
                   {PHONE_DISPLAY}
                 </a>
 
@@ -200,7 +200,7 @@ export default async function DistrictPage({ params }: Props) {
                 href={PHONE_LINK}
                 className="flex items-center justify-center gap-2 bg-[#F97316] hover:bg-[#EA580C] text-white font-black rounded-2xl transition-all active:scale-95 shadow-lg w-full py-4 px-2 text-lg xs:text-xl whitespace-nowrap sm:w-auto sm:px-8 sm:text-2xl"
               >
-                <Phone size={20} className="fill-white shrink-0" />
+                <Phone size={20} className="fill-white shrink-0 pointer-events-none" />
                 <span className="tabular-nums tracking-tight">
                   {PHONE_DISPLAY}
                 </span>

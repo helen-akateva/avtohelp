@@ -82,7 +82,7 @@ export default function Header() {
               <a href={PHONE_UA_LINK}
                 className="flex items-center gap-2 font-black text-white hover:text-[#F97316] group transition-all">
                 <div className="bg-[#F97316] p-1.5 rounded-lg group-hover:bg-white transition-colors">
-                  <Phone size={18} className="text-white group-hover:text-[#F97316] fill-current" />
+                  <Phone size={18} className="text-white group-hover:text-[#F97316] fill-current pointer-events-none" />
                 </div>
                 <span className="text-base whitespace-nowrap">{PHONE_UA_DISPLAY}</span>
               </a>
@@ -94,7 +94,7 @@ export default function Header() {
         <div className="hidden md:flex lg:hidden items-center gap-3 z-[60]">
           <a href={PHONE_LINK} className="flex items-center gap-2 font-black text-white">
             <div className="bg-[#F97316] p-1.5 rounded-full">
-              <Phone size={16} className="text-white fill-current" />
+              <Phone size={16} className="text-white fill-current pointer-events-none" />
             </div>
             <span className="text-sm whitespace-nowrap">{PHONE_DISPLAY}</span>
           </a>
@@ -146,13 +146,13 @@ export default function Header() {
             <div className="mt-auto pb-12 flex flex-col gap-3">
               <a href={PHONE_LINK}
                 className="w-full flex items-center justify-center gap-4 py-4 rounded-2xl bg-[#F97316] text-white font-black text-xl shadow-xl">
-                <Phone size={24} className="fill-white" />
+                <Phone size={24} className="fill-white pointer-events-none" />
                 {PHONE_DISPLAY}
               </a>
               {isUkraine && (
                 <a href={PHONE_UA_LINK}
                   className="w-full flex items-center justify-center gap-4 py-4 rounded-2xl bg-white/10 border border-white/20 text-white font-black text-xl shadow-xl">
-                  <Phone size={24} className="fill-white" />
+                  <Phone size={24} className="fill-white pointer-events-none" />
                   {PHONE_UA_DISPLAY}
                 </a>
               )}

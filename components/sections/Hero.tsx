@@ -50,7 +50,7 @@ export default function Hero() {
             href={PHONE_LINK}
             className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
           >
-            <Phone size={24} className="fill-white" />
+            <Phone size={24} className="fill-white pointer-events-none" />
             {PHONE_DISPLAY}
           </a>
 

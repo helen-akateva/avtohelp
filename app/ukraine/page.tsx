@@ -19,7 +19,6 @@ import {
 } from "@/lib/constants";
 import type { Metadata } from "next";
 import HowToOrder from "@/components/sections/HowToOrder";
-import FinalCTA from "@/components/sections/FinalCTA";
 import FAQ from "@/components/sections/FAQ";
 import TrustBadges from "@/components/sections/TrustBadges";
 import Prices from "@/components/sections/Prices";
@@ -82,7 +81,7 @@ export default function UkrainePage() {
                     href={PHONE_LINK}
                     className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
                   >
-                    <Phone size={24} className="fill-white" />
+                    <Phone size={24} className="fill-white pointer-events-none" />
                     {PHONE_DISPLAY}
                   </a>
                   <div className="flex gap-3 items-center">
@@ -140,7 +139,7 @@ export default function UkrainePage() {
                     href={PHONE_UA_LINK}
                     className="flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
                   >
-                    <Phone size={24} className="fill-white" />
+                    <Phone size={24} className="fill-white pointer-events-none" />
                     {PHONE_UA_DISPLAY}
                   </a>
                   <div className="flex gap-3 items-center">
@@ -242,7 +241,6 @@ export default function UkrainePage() {
         <Services />
         <HowToOrder />
         <FAQ />
-        <FinalCTA />
       </main>
       <Footer />
       <FloatingCall />

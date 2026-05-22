@@ -96,7 +96,7 @@ export default async function CityPage({ params }: Props) {
                   href={PHONE_LINK}
                   className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-black px-6 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto whitespace-nowrap text-[clamp(1.1rem,5vw,1.5rem)]"
                 >
-                  <Phone size={24} className="fill-white shrink-0" />
+                  <Phone size={24} className="fill-white shrink-0 pointer-events-none" />
                   {PHONE_DISPLAY}
                 </a>
                 <nav className="flex gap-3" aria-label="Месенджери">
@@ -192,7 +192,7 @@ export default async function CityPage({ params }: Props) {
                 href={PHONE_LINK}
                 className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-black px-6 py-4 rounded-2xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto whitespace-nowrap text-[clamp(1.1rem,5vw,1.75rem)] shadow-lg shadow-orange-500/20"
               >
-                <Phone size={24} className="fill-white shrink-0" />
+                <Phone size={24} className="fill-white shrink-0 pointer-events-none" />
                 {PHONE_DISPLAY}
               </a>
             </aside>

@@ -129,7 +129,7 @@ export default function Prices() {
               href={PHONE_LINK}
               className="flex items-center justify-center gap-2 bg-[#F97316] text-white font-black text-[13px] xs:text-[14px] sm:text-xl lg:text-2xl py-4 md:py-6 w-full rounded-2xl md:rounded-3xl shadow-lg shadow-orange-100 whitespace-nowrap px-2"
             >
-              <Phone size={20} fill="white" strokeWidth={0} className="shrink-0 w-4 h-4 sm:w-6 sm:h-6" />
+              <Phone size={20} fill="white" strokeWidth={0} className="shrink-0 w-4 h-4 sm:w-6 sm:h-6 pointer-events-none" />
               <span>Замовити: {PHONE_DISPLAY}</span>
             </a>
             {isUkraine && (
@@ -137,7 +137,7 @@ export default function Prices() {
                 href={PHONE_UA_LINK}
                 className="flex items-center justify-center gap-2 bg-white border-2 border-[#F97316] text-[#F97316] font-black text-[13px] xs:text-[14px] sm:text-xl lg:text-2xl py-4 md:py-6 w-full rounded-2xl md:rounded-3xl whitespace-nowrap px-2"
               >
-                <Phone size={20} fill="#F97316" strokeWidth={0} className="shrink-0 w-4 h-4 sm:w-6 sm:h-6" />
+                <Phone size={20} fill="#F97316" strokeWidth={0} className="shrink-0 w-4 h-4 sm:w-6 sm:h-6 pointer-events-none" />
                 <span>Замовити: {PHONE_UA_DISPLAY}</span>
               </a>
             )}

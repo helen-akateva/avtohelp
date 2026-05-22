@@ -22,7 +22,6 @@ import {
 } from "@/lib/constants";
 import Image from "next/image";
 import HowToOrder from "@/components/sections/HowToOrder";
-import FinalCTA from "@/components/sections/FinalCTA";
 
 type Props = {
   params: Promise<{ oblast: string }>;
@@ -105,15 +104,17 @@ export default async function OblastPage({ params }: Props) {
                 <strong className="text-white font-black">50 грн/км</strong> ·
                 Без вихідних
               </p>
-              {/* Два номери з месенджерами */}
+
               <div className="flex flex-col gap-3 w-full sm:w-auto">
-                {/* Перший номер */}
                 <div className="flex flex-col sm:flex-row items-center gap-3">
                   <a
                     href={PHONE_LINK}
                     className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
                   >
-                    <Phone size={24} className="fill-white" />
+                    <Phone
+                      size={24}
+                      className="fill-white pointer-events-none"
+                    />
                     {PHONE_DISPLAY}
                   </a>
                   <div className="flex gap-3 items-center">
@@ -171,7 +172,10 @@ export default async function OblastPage({ params }: Props) {
                     href={PHONE_UA_LINK}
                     className="flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
                   >
-                    <Phone size={24} className="fill-white" />
+                    <Phone
+                      size={24}
+                      className="fill-white pointer-events-none"
+                    />
                     {PHONE_UA_DISPLAY}
                   </a>
                   <div className="flex gap-3 items-center">
@@ -313,15 +317,27 @@ export default async function OblastPage({ params }: Props) {
                 href={PHONE_LINK}
                 className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-black px-6 py-4 rounded-2xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto whitespace-nowrap text-[clamp(1.1rem,5vw,1.75rem)] shadow-lg"
               >
-                <Phone size={24} className="fill-white shrink-0" />
+                <Phone
+                  size={24}
+                  className="fill-white shrink-0 pointer-events-none"
+                />
                 {PHONE_DISPLAY}
+              </a>
+              <a
+                href={PHONE_UA_LINK}
+                className="flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-black px-6 py-4 rounded-2xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto whitespace-nowrap text-[clamp(1.1rem,5vw,1.75rem)] shadow-lg"
+              >
+                <Phone
+                  size={24}
+                  className="fill-white shrink-0 pointer-events-none"
+                />
+                {PHONE_UA_DISPLAY}
               </a>
             </aside>
           </div>
         </section>
 
         <FAQ />
-        <FinalCTA />
       </main>
       <Footer />
       <FloatingCall />

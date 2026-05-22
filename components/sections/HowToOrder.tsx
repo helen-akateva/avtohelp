@@ -79,7 +79,7 @@ export default function HowToOrder() {
             href={PHONE_LINK}
             className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-black text-xl px-10 py-5 rounded-2xl shadow-lg shadow-orange-200 transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
           >
-            <Phone size={22} className="fill-white" />
+            <Phone size={22} className="fill-white pointer-events-none" />
             {PHONE_DISPLAY}
           </a>
           <p className="text-gray-400 text-sm text-center">

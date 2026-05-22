@@ -38,7 +38,7 @@ export default function FinalCTA() {
           href={PHONE_LINK}
           className="flex items-center justify-center gap-3 bg-[#F97316] text-white font-black text-[18px] xs:text-[22px] sm:text-3xl px-4 sm:px-10 py-5 sm:py-7 rounded-[24px] sm:rounded-3xl shadow-2xl shadow-orange-500/40 transition-all active:scale-95 w-full sm:w-auto whitespace-nowrap"
         >
-          <Phone size={24} fill="white" strokeWidth={0} className="shrink-0 w-5 h-5 sm:w-8 sm:h-8" />
+          <Phone size={24} fill="white" strokeWidth={0} className="shrink-0 w-5 h-5 sm:w-8 sm:h-8 pointer-events-none" />
           {PHONE_DISPLAY}
         </a>
 
