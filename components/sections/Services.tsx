@@ -78,7 +78,15 @@ export default function Services() {
             </li>
           ))}
         </ul>
-
+        <div className="bg-amber-50 border border-amber-200 rounded-2xl px-5 py-4 mb-16 flex items-start gap-3">
+          <span className="text-xl shrink-0">⚠️</span>
+          <p className="text-amber-800 text-sm sm:text-base font-medium leading-relaxed">
+            <strong>Послуги маніпулятора не надаємо.</strong> Якщо вам потрібен
+            маніпулятор — зверніться до спеціалізованих служб. Ми займаємось
+            виключно евакуацією легкових авто, позашляховиків та мікроавтобусів
+            до 3.5 тонн.
+          </p>
+        </div>
         <div>
           <h3 className="text-2xl font-black text-[#1E3A5F] mb-8 text-center">
             Як ми працюємо

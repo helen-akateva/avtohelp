@@ -59,7 +59,7 @@ export default async function CityPage({ params }: Props) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
       <Header />
-      <main className="pt-20">
+      <main className="pt-16 lg:pt-20">
         <section className="relative overflow-hidden min-h-[60vh] flex items-center bg-[#1E3A5F]">
           <div className="absolute inset-0 z-0">
             <Image

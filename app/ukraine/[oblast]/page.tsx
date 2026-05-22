@@ -14,6 +14,11 @@ import {
   VIBER_LINK,
   TELEGRAM_LINK,
   WHATSAPP_LINK,
+  PHONE_UA_LINK,
+  PHONE_UA_DISPLAY,
+  VIBER_UA_LINK,
+  TELEGRAM_UA_LINK,
+  WHATSAPP_UA_LINK,
 } from "@/lib/constants";
 import Image from "next/image";
 import HowToOrder from "@/components/sections/HowToOrder";
@@ -65,58 +70,162 @@ export default async function OblastPage({ params }: Props) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
       <Header />
-      <main className="pt-20">
+      <main className="pt-16 lg:pt-20">
         <section className="relative overflow-hidden min-h-[100svh] flex items-center bg-[#1E3A5F]">
-  <div className="absolute inset-0 z-0">
-    <Image
-      src="/images/1.webp"
-      alt={`Евакуатор ${region.name}`}
-      fill
-      priority
-      quality={60}
-      className="object-cover object-[35%_80%] sm:object-[center_60%] lg:object-center"
-    />
-    <div className="absolute inset-0 bg-gradient-to-t from-[#1E3A5F]/95 via-[#1E3A5F]/75 to-[#1E3A5F]/40 sm:hidden" />
-    <div className="absolute inset-0 bg-gradient-to-r from-[#1E3A5F]/90 via-[#1E3A5F]/65 to-[#1E3A5F]/20 hidden sm:block" />
-  </div>
-  <div className="max-w-7xl mx-auto px-4 py-24 sm:py-20 w-full relative z-10">
-    <div className="max-w-2xl flex flex-col gap-5 text-center sm:text-left items-center sm:items-start">
-      <div className="inline-flex items-center gap-2 bg-[#F97316]/20 border border-[#F97316]/40 rounded-full px-4 py-1.5 w-fit">
-        <span className="w-2 h-2 rounded-full bg-[#F97316] animate-pulse" aria-hidden="true" />
-        <span className="text-[#F97316] text-sm font-bold tracking-wide">
-          Україна · {region.name}
-        </span>
-      </div>
-      <h1 className="text-3xl sm:text-5xl xl:text-6xl font-black text-white leading-[1.1]">
-        Евакуатор {region.center.name} та {region.name} —{" "}
-        <span className="text-[#F97316]">швидкий виклик</span> 24/7
-      </h1>
-      <p className="text-base sm:text-xl text-white/80 font-medium">
-        Подача від{" "}
-        <strong className="text-white font-black">1000 грн</strong> ·{" "}
-        <strong className="text-white font-black">50 грн/км</strong> · Без вихідних
-      </p>
-          <a
-            href={PHONE_LINK}
-            className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
-          >
-            <Phone size={24} className="fill-white" />
-            {PHONE_DISPLAY}
-          </a>
-      <div className="flex gap-4 items-center">
-        <a href={VIBER_LINK} target="_blank" rel="noopener noreferrer" className="hover:scale-110 active:scale-90 transition-transform" aria-label="Viber">
-          <Image src="/icons/viber.svg" alt="" width={44} height={44} unoptimized />
-        </a>
-        <a href={TELEGRAM_LINK} target="_blank" rel="noopener noreferrer" className="hover:scale-110 active:scale-90 transition-transform" aria-label="Telegram">
-          <Image src="/icons/telegram.svg" alt="" width={44} height={44} unoptimized />
-        </a>
-        <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="hover:scale-110 active:scale-90 transition-transform" aria-label="WhatsApp">
-          <Image src="/icons/whatsapp.svg" alt="" width={44} height={44} unoptimized />
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
+          <div className="absolute inset-0 z-0">
+            <Image
+              src="/images/1.webp"
+              alt={`Евакуатор ${region.name}`}
+              fill
+              priority
+              quality={60}
+              className="object-cover object-[35%_80%] sm:object-[center_60%] lg:object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#1E3A5F]/95 via-[#1E3A5F]/75 to-[#1E3A5F]/40 sm:hidden" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#1E3A5F]/90 via-[#1E3A5F]/65 to-[#1E3A5F]/20 hidden sm:block" />
+          </div>
+          <div className="max-w-7xl mx-auto px-4 py-24 sm:py-20 w-full relative z-10">
+            <div className="max-w-2xl flex flex-col gap-5 text-center sm:text-left items-center sm:items-start">
+              <div className="inline-flex items-center gap-2 bg-[#F97316]/20 border border-[#F97316]/40 rounded-full px-4 py-1.5 w-fit">
+                <span
+                  className="w-2 h-2 rounded-full bg-[#F97316] animate-pulse"
+                  aria-hidden="true"
+                />
+                <span className="text-[#F97316] text-sm font-bold tracking-wide">
+                  Україна · {region.name}
+                </span>
+              </div>
+              <h1 className="text-3xl sm:text-5xl xl:text-6xl font-black text-white leading-[1.1]">
+                Евакуатор {region.center.name} та {region.name} —{" "}
+                <span className="text-[#F97316]">швидкий виклик</span> 24/7
+              </h1>
+              <p className="text-base sm:text-xl text-white/80 font-medium">
+                Подача від{" "}
+                <strong className="text-white font-black">1000 грн</strong> ·{" "}
+                <strong className="text-white font-black">50 грн/км</strong> ·
+                Без вихідних
+              </p>
+              {/* Два номери з месенджерами */}
+              <div className="flex flex-col gap-3 w-full sm:w-auto">
+                {/* Перший номер */}
+                <div className="flex flex-col sm:flex-row items-center gap-3">
+                  <a
+                    href={PHONE_LINK}
+                    className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
+                  >
+                    <Phone size={24} className="fill-white" />
+                    {PHONE_DISPLAY}
+                  </a>
+                  <div className="flex gap-3 items-center">
+                    <a
+                      href={VIBER_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="Viber"
+                    >
+                      <Image
+                        src="/icons/viber.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                      />
+                    </a>
+                    <a
+                      href={TELEGRAM_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="Telegram"
+                    >
+                      <Image
+                        src="/icons/telegram.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                      />
+                    </a>
+                    <a
+                      href={WHATSAPP_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="WhatsApp"
+                    >
+                      <Image
+                        src="/icons/whatsapp.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                      />
+                    </a>
+                  </div>
+                </div>
+
+                {/* Другий номер */}
+                <div className="flex flex-col sm:flex-row items-center gap-3">
+                  <a
+                    href={PHONE_UA_LINK}
+                    className="flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
+                  >
+                    <Phone size={24} className="fill-white" />
+                    {PHONE_UA_DISPLAY}
+                  </a>
+                  <div className="flex gap-3 items-center">
+                    <a
+                      href={VIBER_UA_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="Viber"
+                    >
+                      <Image
+                        src="/icons/viber.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                      />
+                    </a>
+                    <a
+                      href={TELEGRAM_UA_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="Telegram"
+                    >
+                      <Image
+                        src="/icons/telegram.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                      />
+                    </a>
+                    <a
+                      href={WHATSAPP_UA_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="WhatsApp"
+                    >
+                      <Image
+                        src="/icons/whatsapp.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                      />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
 
         <TrustBadges />
         <Prices />

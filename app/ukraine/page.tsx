@@ -11,6 +11,11 @@ import {
   WHATSAPP_LINK,
   PHONE_LINK,
   PHONE_DISPLAY,
+  PHONE_UA_LINK,
+  PHONE_UA_DISPLAY,
+  VIBER_UA_LINK,
+  TELEGRAM_UA_LINK,
+  WHATSAPP_UA_LINK,
 } from "@/lib/constants";
 import type { Metadata } from "next";
 import HowToOrder from "@/components/sections/HowToOrder";
@@ -32,7 +37,7 @@ export default function UkrainePage() {
   return (
     <>
       <Header />
-      <main className="pt-20">
+      <main className="pt-16 lg:pt-20">
         <section className="relative overflow-hidden min-h-[100svh] flex items-center bg-[#1E3A5F]">
           <div className="absolute inset-0 z-0">
             <Image
@@ -69,59 +74,123 @@ export default function UkrainePage() {
                 Без вихідних
               </p>
 
-              <a
-                href={PHONE_LINK}
-                className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
-              >
-                <Phone size={24} className="fill-white" />
-                {PHONE_DISPLAY}
-              </a>
-              <div className="flex gap-4 items-center">
-                <a
-                  href={VIBER_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:scale-110 active:scale-90 transition-transform"
-                  aria-label="Viber"
-                >
-                  <Image
-                    src="/icons/viber.svg"
-                    alt=""
-                    width={44}
-                    height={44}
-                    unoptimized
-                  />
-                </a>
-                <a
-                  href={TELEGRAM_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:scale-110 active:scale-90 transition-transform"
-                  aria-label="Telegram"
-                >
-                  <Image
-                    src="/icons/telegram.svg"
-                    alt=""
-                    width={44}
-                    height={44}
-                    unoptimized
-                  />
-                </a>
-                <a
-                  href={WHATSAPP_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:scale-110 active:scale-90 transition-transform"
-                  aria-label="WhatsApp"
-                >
-                  <Image
-                    src="/icons/whatsapp.svg"
-                    alt=""
-                    width={44}
-                    height={44}
-                    unoptimized
-                  />
-                </a>
+              {/* Два номери з месенджерами */}
+              <div className="flex flex-col gap-3 w-full sm:w-auto">
+                {/* Перший номер */}
+                <div className="flex flex-col sm:flex-row items-center gap-3">
+                  <a
+                    href={PHONE_LINK}
+                    className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
+                  >
+                    <Phone size={24} className="fill-white" />
+                    {PHONE_DISPLAY}
+                  </a>
+                  <div className="flex gap-3 items-center">
+                    <a
+                      href={VIBER_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="Viber"
+                    >
+                      <Image
+                        src="/icons/viber.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                      />
+                    </a>
+                    <a
+                      href={TELEGRAM_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="Telegram"
+                    >
+                      <Image
+                        src="/icons/telegram.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                      />
+                    </a>
+                    <a
+                      href={WHATSAPP_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="WhatsApp"
+                    >
+                      <Image
+                        src="/icons/whatsapp.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                      />
+                    </a>
+                  </div>
+                </div>
+
+                {/* Другий номер */}
+                <div className="flex flex-col sm:flex-row items-center gap-3">
+                  <a
+                    href={PHONE_UA_LINK}
+                    className="flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
+                  >
+                    <Phone size={24} className="fill-white" />
+                    {PHONE_UA_DISPLAY}
+                  </a>
+                  <div className="flex gap-3 items-center">
+                    <a
+                      href={VIBER_UA_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="Viber"
+                    >
+                      <Image
+                        src="/icons/viber.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                      />
+                    </a>
+                    <a
+                      href={TELEGRAM_UA_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="Telegram"
+                    >
+                      <Image
+                        src="/icons/telegram.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                      />
+                    </a>
+                    <a
+                      href={WHATSAPP_UA_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="WhatsApp"
+                    >
+                      <Image
+                        src="/icons/whatsapp.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                      />
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>

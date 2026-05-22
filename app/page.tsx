@@ -46,7 +46,7 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
       <Header />
-      <main className="pt-20">
+      <main className="pt-16 lg:pt-20">
         <Hero />
         <TrustBadges />
         <Prices />
