@@ -7,8 +7,8 @@ export const TELEGRAM_LINK = `https://t.me/+${PHONE}`;
 export const WHATSAPP_LINK = `https://wa.me/${PHONE}`;
 
 // ── Вся Україна (другий номер) ────────────────────
-export const PHONE_UA = '380996907820';
-export const PHONE_UA_DISPLAY = '+38 (099) 690-78-20';
+export const PHONE_UA = '380638223997';
+export const PHONE_UA_DISPLAY = '+38 (063) 822-39-97';
 export const PHONE_UA_LINK = `tel:+${PHONE_UA}`;
 export const VIBER_UA_LINK = `viber://chat?number=%2B${PHONE_UA}`;
 export const TELEGRAM_UA_LINK = `https://t.me/+${PHONE_UA}`;
