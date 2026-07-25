@@ -13,6 +13,11 @@ export const metadata: Metadata = {
   verification: {
     google: 'vhIu89eOLQKGIzZKFWyFS55xcVgq4d9hMUs6bfMrJtU',
   },
+  formatDetection: {
+    telephone: false,
+    email: false,
+    address: false,
+  },
 };
 
 export default function RootLayout({

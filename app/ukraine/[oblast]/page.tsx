@@ -100,7 +100,7 @@ export default async function OblastPage({ params }: Props) {
               </h1>
               <p className="text-base sm:text-xl text-white/80 font-medium">
                 Подача від{" "}
-                <strong className="text-white font-black">1000 грн</strong> ·{" "}
+                <strong className="text-white font-black">1500 грн</strong> ·{" "}
                 <strong className="text-white font-black">50 грн/км</strong> ·
                 Без вихідних
               </p>
@@ -108,21 +108,21 @@ export default async function OblastPage({ params }: Props) {
               <div className="flex flex-col gap-3 w-full sm:w-auto">
                 <div className="flex flex-col sm:flex-row items-center gap-3">
                   <a
-                    href={PHONE_LINK}
-                    className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
+                    href={PHONE_UA_LINK}
+                    className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-extrabold text-lg sm:text-xl px-6 sm:px-8 py-4 min-h-[56px] rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
                   >
                     <Phone
                       size={24}
-                      className="fill-white pointer-events-none"
+                      className="fill-white shrink-0 pointer-events-none"
                     />
-                    {PHONE_DISPLAY}
+                    <span className="pointer-events-none">{PHONE_UA_DISPLAY}</span>
                   </a>
                   <div className="flex gap-3 items-center">
                     <a
-                      href={VIBER_LINK}
+                      href={VIBER_UA_LINK}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="hover:scale-110 active:scale-90 transition-transform"
+                      className="flex items-center justify-center w-11 h-11 hover:scale-110 active:scale-90 transition-transform"
                       aria-label="Viber"
                     >
                       <Image
@@ -131,13 +131,14 @@ export default async function OblastPage({ params }: Props) {
                         width={44}
                         height={44}
                         unoptimized
+                        className="pointer-events-none"
                       />
                     </a>
                     <a
-                      href={TELEGRAM_LINK}
+                      href={TELEGRAM_UA_LINK}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="hover:scale-110 active:scale-90 transition-transform"
+                      className="flex items-center justify-center w-11 h-11 hover:scale-110 active:scale-90 transition-transform"
                       aria-label="Telegram"
                     >
                       <Image
@@ -146,13 +147,14 @@ export default async function OblastPage({ params }: Props) {
                         width={44}
                         height={44}
                         unoptimized
+                        className="pointer-events-none"
                       />
                     </a>
                     <a
-                      href={WHATSAPP_LINK}
+                      href={WHATSAPP_UA_LINK}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="hover:scale-110 active:scale-90 transition-transform"
+                      className="flex items-center justify-center w-11 h-11 hover:scale-110 active:scale-90 transition-transform"
                       aria-label="WhatsApp"
                     >
                       <Image
@@ -161,6 +163,7 @@ export default async function OblastPage({ params }: Props) {
                         width={44}
                         height={44}
                         unoptimized
+                        className="pointer-events-none"
                       />
                     </a>
                   </div>
@@ -169,21 +172,21 @@ export default async function OblastPage({ params }: Props) {
                 {/* Другий номер */}
                 <div className="flex flex-col sm:flex-row items-center gap-3">
                   <a
-                    href={PHONE_UA_LINK}
-                    className="flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-extrabold text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
+                    href={PHONE_LINK}
+                    className="flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-extrabold text-lg sm:text-xl px-6 sm:px-8 py-4 min-h-[56px] rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
                   >
                     <Phone
                       size={24}
-                      className="fill-white pointer-events-none"
+                      className="fill-white shrink-0 pointer-events-none"
                     />
-                    {PHONE_UA_DISPLAY}
+                    <span className="pointer-events-none">{PHONE_DISPLAY}</span>
                   </a>
                   <div className="flex gap-3 items-center">
                     <a
-                      href={VIBER_UA_LINK}
+                      href={VIBER_LINK}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="hover:scale-110 active:scale-90 transition-transform"
+                      className="flex items-center justify-center w-11 h-11 hover:scale-110 active:scale-90 transition-transform"
                       aria-label="Viber"
                     >
                       <Image
@@ -192,13 +195,14 @@ export default async function OblastPage({ params }: Props) {
                         width={44}
                         height={44}
                         unoptimized
+                        className="pointer-events-none"
                       />
                     </a>
                     <a
-                      href={TELEGRAM_UA_LINK}
+                      href={TELEGRAM_LINK}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="hover:scale-110 active:scale-90 transition-transform"
+                      className="flex items-center justify-center w-11 h-11 hover:scale-110 active:scale-90 transition-transform"
                       aria-label="Telegram"
                     >
                       <Image
@@ -207,13 +211,14 @@ export default async function OblastPage({ params }: Props) {
                         width={44}
                         height={44}
                         unoptimized
+                        className="pointer-events-none"
                       />
                     </a>
                     <a
-                      href={WHATSAPP_UA_LINK}
+                      href={WHATSAPP_LINK}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="hover:scale-110 active:scale-90 transition-transform"
+                      className="flex items-center justify-center w-11 h-11 hover:scale-110 active:scale-90 transition-transform"
                       aria-label="WhatsApp"
                     >
                       <Image
@@ -222,6 +227,7 @@ export default async function OblastPage({ params }: Props) {
                         width={44}
                         height={44}
                         unoptimized
+                        className="pointer-events-none"
                       />
                     </a>
                   </div>
@@ -232,7 +238,7 @@ export default async function OblastPage({ params }: Props) {
         </section>
 
         <TrustBadges />
-        <Prices showSecondPhone/>
+        <Prices showSecondPhone />
         <Services />
         <HowToOrder />
 
@@ -314,24 +320,24 @@ export default async function OblastPage({ params }: Props) {
                 прихованих платежів.
               </p>
               <a
-                href={PHONE_LINK}
-                className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-black px-6 py-4 rounded-2xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto whitespace-nowrap text-[clamp(1.1rem,5vw,1.75rem)] shadow-lg"
+                href={PHONE_UA_LINK}
+                className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-black px-4 sm:px-6 py-4 min-h-[56px] rounded-2xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto text-[clamp(1rem,4.5vw,1.75rem)] shadow-lg"
               >
                 <Phone
                   size={24}
                   className="fill-white shrink-0 pointer-events-none"
                 />
-                {PHONE_DISPLAY}
+                <span className="pointer-events-none">{PHONE_UA_DISPLAY}</span>
               </a>
               <a
-                href={PHONE_UA_LINK}
-                className="flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-black px-6 py-4 rounded-2xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto whitespace-nowrap text-[clamp(1.1rem,5vw,1.75rem)] shadow-lg"
+                href={PHONE_LINK}
+                className="flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-black px-4 sm:px-6 py-4 min-h-[56px] rounded-2xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto text-[clamp(1rem,4.5vw,1.75rem)] shadow-lg"
               >
                 <Phone
                   size={24}
                   className="fill-white shrink-0 pointer-events-none"
                 />
-                {PHONE_UA_DISPLAY}
+                <span className="pointer-events-none">{PHONE_DISPLAY}</span>
               </a>
             </aside>
           </div>

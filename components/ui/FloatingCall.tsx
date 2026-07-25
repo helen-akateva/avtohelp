@@ -53,11 +53,11 @@ export default function FloatingCall() {
           {isUkraine ? (
             <>
               {/* Перший номер */}
-              <a href={PHONE_LINK}
+              <a href={PHONE_UA_LINK}
                 className="flex items-center gap-2 bg-white rounded-full shadow-xl px-4 h-12 hover:scale-105 transition-transform border border-gray-100"
-                aria-label={`Зателефонувати ${PHONE_DISPLAY}`}>
+                aria-label={`Зателефонувати ${PHONE_UA_DISPLAY}`}>
                 <Phone size={16} className="text-[#F97316] fill-[#F97316] shrink-0" />
-                <span className="text-sm font-bold text-[#1E3A5F] whitespace-nowrap">{PHONE_DISPLAY}</span>
+                <span className="text-sm font-bold text-[#1E3A5F] whitespace-nowrap">{PHONE_UA_DISPLAY}</span>
               </a>
 
               {/* Месенджери першого номера */}
@@ -73,11 +73,11 @@ export default function FloatingCall() {
               <div className="w-12 h-px bg-white/40 my-1" />
 
               {/* Другий номер */}
-              <a href={PHONE_UA_LINK}
+              <a href={PHONE_LINK}
                 className="flex items-center gap-2 bg-white rounded-full shadow-xl px-4 h-12 hover:scale-105 transition-transform border border-gray-100"
-                aria-label={`Зателефонувати ${PHONE_UA_DISPLAY}`}>
+                aria-label={`Зателефонувати ${PHONE_DISPLAY}`}>
                 <Phone size={16} className="text-[#F97316] fill-[#F97316] shrink-0" />
-                <span className="text-sm font-bold text-[#1E3A5F] whitespace-nowrap">{PHONE_UA_DISPLAY}</span>
+                <span className="text-sm font-bold text-[#1E3A5F] whitespace-nowrap">{PHONE_DISPLAY}</span>
               </a>
 
               {/* Месенджери другого номера */}

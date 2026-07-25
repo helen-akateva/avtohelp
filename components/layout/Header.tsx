@@ -133,7 +133,11 @@ export default function Header() {
         </div>
 
         {/* MOB MENU OVERLAY */}
-        <div className={`fixed inset-0 bg-[#1E3A5F] z-[50] pt-24 transform transition-transform duration-500 ease-in-out ${isOpen ? "translate-x-0" : "translate-x-full"} lg:hidden flex flex-col`}>
+        <div
+          className={`fixed inset-0 bg-[#1E3A5F] z-[50] pt-24 transform transition-transform duration-500 ease-in-out ${isOpen ? "translate-x-0" : "translate-x-full pointer-events-none"} lg:hidden flex flex-col`}
+          aria-hidden={!isOpen}
+          inert={!isOpen}
+        >
           <div className="flex flex-col h-full px-8 overflow-y-auto">
             <nav className="flex flex-col mb-12">
               {navLinks.map((link) => (
