@@ -98,12 +98,17 @@ export default async function OblastPage({ params }: Props) {
                 Евакуатор {region.center.name} та {region.name} —{" "}
                 <span className="text-[#F97316]">швидкий виклик</span> 24/7
               </h1>
-              <p className="text-base sm:text-xl text-white/80 font-medium">
-                Подача від{" "}
-                <strong className="text-white font-black">1500 грн</strong> ·{" "}
-                <strong className="text-white font-black">50 грн/км</strong> ·
-                Без вихідних
-              </p>
+              <div className="flex flex-col gap-1">
+                <span className="text-[#F97316] font-black text-2xl sm:text-4xl leading-tight">
+                  Не маніпулятор!
+                </span>
+                <p className="text-base sm:text-xl text-white/80 font-medium">
+                  Подача від{" "}
+                  <strong className="text-white font-black">1500 грн</strong> ·{" "}
+                  <strong className="text-white font-black">50 грн/км</strong> ·
+                  Без вихідних
+                </p>
+              </div>
 
               <div className="flex flex-col gap-3 w-full sm:w-auto">
                 <div className="flex flex-col sm:flex-row items-center gap-3">
@@ -115,7 +120,9 @@ export default async function OblastPage({ params }: Props) {
                       size={24}
                       className="fill-white shrink-0 pointer-events-none"
                     />
-                    <span className="pointer-events-none">{PHONE_UA_DISPLAY}</span>
+                    <span className="pointer-events-none">
+                      {PHONE_UA_DISPLAY}
+                    </span>
                   </a>
                   <div className="flex gap-3 items-center">
                     <a

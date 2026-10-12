@@ -54,11 +54,11 @@ export default function UkrainePage() {
             <div className="max-w-2xl flex flex-col gap-5 text-center sm:text-left items-center sm:items-start">
               <div className="inline-flex items-center gap-2 bg-[#F97316]/20 border border-[#F97316]/40 rounded-full px-4 py-1.5 w-fit">
                 <span
-                  className="w-2 h-2 rounded-full bg-[#F97316] animate-pulse"
+                  className="w-2 h-2 rounded-full bg-[#F97316] animate-pulse shrink-0"
                   aria-hidden="true"
                 />
                 <span className="text-[#F97316] text-sm font-bold tracking-wide">
-                  Працюємо 24/7 · 365 днів
+                  Працюємо 24/7 · 365 днів{" "}
                 </span>
               </div>
               <h1 className="text-3xl sm:text-5xl xl:text-6xl font-black text-white leading-[1.1]">
@@ -66,12 +66,17 @@ export default function UkrainePage() {
                 <span className="text-[#F97316]">по всій Україні</span> —
                 швидкий виклик 24/7
               </h1>
-              <p className="text-base sm:text-xl text-white/80 font-medium">
-                Подача від{" "}
-                <strong className="text-white font-black">1500 грн</strong> ·{" "}
-                <strong className="text-white font-black">50 грн/км</strong> ·
-                Без вихідних
-              </p>
+              <div className="flex flex-col gap-1">
+                <span className="text-[#F97316] font-black text-2xl sm:text-4xl leading-tight">
+                  Не маніпулятор!
+                </span>
+                <p className="text-base sm:text-xl text-white/80 font-medium">
+                  Подача від{" "}
+                  <strong className="text-white font-black">1500 грн</strong> ·{" "}
+                  <strong className="text-white font-black">50 грн/км</strong> ·
+                  Без вихідних
+                </p>
+              </div>
 
               {/* Два номери з месенджерами */}
               <div className="flex flex-col gap-3 w-full sm:w-auto">
@@ -85,7 +90,9 @@ export default function UkrainePage() {
                       size={24}
                       className="fill-white shrink-0 pointer-events-none"
                     />
-                    <span className="pointer-events-none">{PHONE_UA_DISPLAY}</span>
+                    <span className="pointer-events-none">
+                      {PHONE_UA_DISPLAY}
+                    </span>
                   </a>
                   <div className="flex gap-3 items-center">
                     <a
