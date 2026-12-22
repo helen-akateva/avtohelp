@@ -9,11 +9,16 @@ import Services from "@/components/sections/Services";
 import FAQ from "@/components/sections/FAQ";
 import { Phone } from "lucide-react";
 import {
-  PHONE_LINK,
+ PHONE_LINK,
   PHONE_DISPLAY,
   VIBER_LINK,
   TELEGRAM_LINK,
   WHATSAPP_LINK,
+  PHONE_UA_LINK,
+  PHONE_UA_DISPLAY,
+  VIBER_UA_LINK,
+  TELEGRAM_UA_LINK,
+  WHATSAPP_UA_LINK,
 } from "@/lib/constants";
 import Image from "next/image";
 import ServiceZones from "@/components/sections/ServiceZones";
@@ -93,65 +98,135 @@ export default async function DistrictPage({ params }: Props) {
                 <strong className="text-white">70 грн/км</strong> · Цілодобово
                 без вихідних
               </p>
-              <div className="flex flex-wrap gap-3 items-center">
-                <a
-                  href={PHONE_LINK}
-                  className="flex items-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-black text-xl px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
-                >
-                  <Phone size={22} className="fill-white pointer-events-none" />
-                  {PHONE_DISPLAY}
-                </a>
+              <div className="flex flex-col gap-3 w-full sm:w-auto">
+                <div className="flex flex-col sm:flex-row items-center gap-3">
+                  <a
+                    href={PHONE_UA_LINK}
+                    className="flex items-center justify-center gap-3 bg-[#F97316] hover:bg-[#EA580C] text-white font-extrabold text-lg sm:text-xl px-6 sm:px-8 py-4 min-h-[56px] rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
+                  >
+                    <Phone
+                      size={24}
+                      className="fill-white shrink-0 pointer-events-none"
+                    />
+                    <span className="pointer-events-none">
+                      {PHONE_UA_DISPLAY}
+                    </span>
+                  </a>
+                  <div className="flex gap-3 items-center">
+                    <a
+                      href={VIBER_UA_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center w-11 h-11 hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="Viber"
+                    >
+                      <Image
+                        src="/icons/viber.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                        className="pointer-events-none"
+                      />
+                    </a>
+                    <a
+                      href={TELEGRAM_UA_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center w-11 h-11 hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="Telegram"
+                    >
+                      <Image
+                        src="/icons/telegram.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                        className="pointer-events-none"
+                      />
+                    </a>
+                    <a
+                      href={WHATSAPP_UA_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center w-11 h-11 hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="WhatsApp"
+                    >
+                      <Image
+                        src="/icons/whatsapp.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                        className="pointer-events-none"
+                      />
+                    </a>
+                  </div>
+                </div>
 
-                <nav
-                  className="flex gap-3"
-                  aria-label="Зв'язок через месенджери"
-                >
+                {/* Другий номер */}
+                <div className="flex flex-col sm:flex-row items-center gap-3">
                   <a
-                    href={VIBER_LINK}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:scale-110 transition-transform"
-                    aria-label="Написати у Viber"
+                    href={PHONE_LINK}
+                    className="flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-extrabold text-lg sm:text-xl px-6 sm:px-8 py-4 min-h-[56px] rounded-2xl shadow-xl transition-all hover:scale-[1.03] active:scale-95 w-full sm:w-auto"
                   >
-                    <Image
-                      src="/icons/viber.svg"
-                      alt=""
-                      width={44}
-                      height={44}
-                      unoptimized
+                    <Phone
+                      size={24}
+                      className="fill-white shrink-0 pointer-events-none"
                     />
+                    <span className="pointer-events-none">{PHONE_DISPLAY}</span>
                   </a>
-                  <a
-                    href={TELEGRAM_LINK}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:scale-110 transition-transform"
-                    aria-label="Написати у Telegram"
-                  >
-                    <Image
-                      src="/icons/telegram.svg"
-                      alt=""
-                      width={44}
-                      height={44}
-                      unoptimized
-                    />
-                  </a>
-                  <a
-                    href={WHATSAPP_LINK}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:scale-110 transition-transform"
-                    aria-label="Написати у WhatsApp"
-                  >
-                    <Image
-                      src="/icons/whatsapp.svg"
-                      alt=""
-                      width={44}
-                      height={44}
-                      unoptimized
-                    />
-                  </a>
-                </nav>
+                  <div className="flex gap-3 items-center">
+                    <a
+                      href={VIBER_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center w-11 h-11 hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="Viber"
+                    >
+                      <Image
+                        src="/icons/viber.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                        className="pointer-events-none"
+                      />
+                    </a>
+                    <a
+                      href={TELEGRAM_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center w-11 h-11 hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="Telegram"
+                    >
+                      <Image
+                        src="/icons/telegram.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                        className="pointer-events-none"
+                      />
+                    </a>
+                    <a
+                      href={WHATSAPP_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center w-11 h-11 hover:scale-110 active:scale-90 transition-transform"
+                      aria-label="WhatsApp"
+                    >
+                      <Image
+                        src="/icons/whatsapp.svg"
+                        alt=""
+                        width={44}
+                        height={44}
+                        unoptimized
+                        className="pointer-events-none"
+                      />
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -192,15 +267,19 @@ export default async function DistrictPage({ params }: Props) {
               <p id="cta-heading" className="font-black text-xl">
                 Потрібен евакуатор у {district.nameLoc} районі?
               </p>
-            <p>
-          Оплата виключно <strong>після доставки автомобіля</strong> до місця призначення.
-          Вартість евакуатора погоджується до виїзду — ніяких прихованих платежів.
-        </p>
+              <p>
+                Оплата виключно <strong>після доставки автомобіля</strong> до
+                місця призначення. Вартість евакуатора погоджується до виїзду —
+                ніяких прихованих платежів.
+              </p>
               <a
                 href={PHONE_LINK}
                 className="flex items-center justify-center gap-2 bg-[#F97316] hover:bg-[#EA580C] text-white font-black rounded-2xl transition-all active:scale-95 shadow-lg w-full py-4 px-2 text-lg xs:text-xl whitespace-nowrap sm:w-auto sm:px-8 sm:text-2xl"
               >
-                <Phone size={20} className="fill-white shrink-0 pointer-events-none" />
+                <Phone
+                  size={20}
+                  className="fill-white shrink-0 pointer-events-none"
+                />
                 <span className="tabular-nums tracking-tight">
                   {PHONE_DISPLAY}
                 </span>
