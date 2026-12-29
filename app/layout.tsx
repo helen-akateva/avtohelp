@@ -3,6 +3,7 @@ import { Geist } from 'next/font/google';
 import Script from 'next/script';
 import './globals.css';
 import { SITE_NAME, SITE_DESCRIPTION, PHONE_DISPLAY } from '@/lib/constants';
+import AnalyticsTracker from '@/components/AnalyticsTracker';
 
 const geist = Geist({ subsets: ['latin'], display: 'optional', preload: true });
 
@@ -54,6 +55,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </noscript>
 
         {children}
+        <AnalyticsTracker />
       </body>
     </html>
   );

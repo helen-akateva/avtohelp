@@ -27,20 +27,26 @@ const securityHeaders = [
   }
 ];
 
+const isStaticExport = process.env.BUILD_STATIC === "true";
+
 const nextConfig: NextConfig = {
+  output: isStaticExport ? "export" : undefined,
   images: {
     qualities: [60],
     formats: ["image/avif", "image/webp"],
+    unoptimized: isStaticExport,
   },
-  async headers() {
-    return [
-      {
-        // Apply these headers to all routes
-        source: '/(.*)',
-        headers: securityHeaders,
-      },
-    ]
-  },
+  ...(isStaticExport ? {} : {
+    async headers() {
+      return [
+        {
+          // Apply these headers to all routes
+          source: '/(.*)',
+          headers: securityHeaders,
+        },
+      ]
+    },
+  }),
 };
 
 export default nextConfig;
