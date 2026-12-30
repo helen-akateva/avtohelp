@@ -201,6 +201,19 @@ export const ukraineRegions: UkraineRegion[] = [
     ],
   },
   {
+    slug: "poltavska-oblast",
+    name: "Полтавська область",
+    nameGen: "Полтавської області",
+    nameLoc: "Полтавській області",
+    active: true,
+    center: { slug: "poltava", name: "Полтава", nameGen: "Полтави", nameLoc: "Полтаві" },
+    cities: [
+      { slug: "kremenchuk", name: "Кременчук", nameGen: "Кременчука", nameLoc: "Кременчуці" },
+      { slug: "lubny",      name: "Лубни",      nameGen: "Лубен",      nameLoc: "Лубнах"      },
+      { slug: "myrhorod",   name: "Миргород",   nameGen: "Миргорода",  nameLoc: "Миргороді"   },
+    ],
+  },
+  {
     slug: "kirovohradska-oblast",
     name: "Кіровоградська область",
     nameGen: "Кіровоградської області",
