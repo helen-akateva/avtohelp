@@ -3,6 +3,8 @@ import { oblastCities } from "@/lib/data/oblast-cities";
 import { ukraineRegions } from "@/lib/data/ukraine-regions";
 import { MetadataRoute } from "next";
 
+export const dynamic = "force-static";
+
 const BASE_URL = "https://evakuator-avtohelp.com.ua";
 
 export default function sitemap(): MetadataRoute.Sitemap {

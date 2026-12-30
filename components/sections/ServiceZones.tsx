@@ -32,6 +32,9 @@ const oblastCities = [
   "Вишневе",
   "Гостомель",
   "Борщагівка",
+  "Яготин",
+  "Білогородка",
+  "Боярка",
 ];
 
 export default function ServiceZones() {

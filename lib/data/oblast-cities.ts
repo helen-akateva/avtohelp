@@ -14,4 +14,7 @@ export const oblastCities = [
   { slug: 'vyshneve',      name: 'Вишневе',      nameGen: 'Вишневого',       nameLoc: 'Вишневому'         },
   { slug: 'hostomel',      name: 'Гостомель',    nameGen: 'Гостомеля',       nameLoc: 'Гостомелі'         },
   { slug: 'borshchahivka', name: 'Борщагівка',   nameGen: 'Борщагівки',      nameLoc: 'Борщагівці'        },
+  { slug: 'yahotyn',       name: 'Яготин',       nameGen: 'Яготина',         nameLoc: 'Яготині'           },
+  { slug: 'bilohorodka',   name: 'Білогородка',  nameGen: 'Білогородки',     nameLoc: 'Білогородці'       },
+  { slug: 'boiarka',       name: 'Боярка',       nameGen: 'Боярки',          nameLoc: 'Боярці'            },
 ];
